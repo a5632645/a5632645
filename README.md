@@ -11,7 +11,7 @@ I am interested in digital signal processing and enjoy making hardware or softwa
 ---
 
 ### 主要使用/mainly used
-c, c++, python, cmake, mathematica, vscode, oh-my-pi
+c, c++, python, cmake, mathematica, vscode, pi with deepseek-v4.1-flash, codex with gpt-6.2-sol
 
 ---
 
